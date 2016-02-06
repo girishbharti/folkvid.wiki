@@ -4,4 +4,5 @@ Welcome to the folkvid wiki!
 [upload](https://github.com/girishbharti/folkvid)
 [download](https://github.com/girishbharti/folkvid)
 [homepage](https://github.com/girishbharti/folkvid)
+[back](https://github.com/girishbharti/folkvid)
 [wiki](https://github.com/girishbharti/folkvid)
